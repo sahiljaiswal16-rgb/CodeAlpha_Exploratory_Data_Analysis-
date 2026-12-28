@@ -1,0 +1,24 @@
+
+STUDENT PERFORMANCE - EDA REPORT
+================================
+
+Dataset Overview
+----------------
+Total Students: 395
+Total Columns: 33
+
+Final Grade Statistics
+---------------------
+Average Grade: 10.42
+Median Grade: 11.00
+Highest Grade: 20
+Lowest Grade: 0
+
+Data Quality
+------------
+Missing Values: 0
+Duplicate Rows: 0
+
+Correlation
+-----------
+Absences vs Final Grade: 0.034
